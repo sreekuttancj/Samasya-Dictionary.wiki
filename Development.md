@@ -6,4 +6,4 @@ If the meaning of a word is not available then the user can send that word to us
 
 ### Malayalam Keypad
 
-The application uses its own Malayalam key pad
+The application uses its own Malayalam keypad
