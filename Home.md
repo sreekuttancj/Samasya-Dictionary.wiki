@@ -4,9 +4,9 @@ Malayalam Dictionary is the one of the simplest, fast and user-friendly Malayala
 
 ### Features
 ***
-* English Malayalam dictionary covers most of the words with OXFORD dictionary.
+* English to Malayalam meaning.
 
-* Malayalam English dictionary
+* Malayalam to English meaning
 
 * Integrated Google Translator
 
@@ -14,14 +14,15 @@ Malayalam Dictionary is the one of the simplest, fast and user-friendly Malayala
 
 * English Pronunciation
 
-* Add to Favorite
+* Save Favorite words
 
-* Store Search History
-
-* Option for Block Ads
+* Maintain Search History
 
 * Speech to Text
 
 * User can copy  English words within the dictionary
 
 * Compatible with both Tablets and Mobile phones
+* Option for Block Ads
+
+* Option for Block Ads
