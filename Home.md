@@ -2,6 +2,9 @@
 
 Malayalam Dictionary is the one of the simplest, fast and user-friendly Malayalam dictionary app available on play store. The app is free and fully offline. The application contains more than 2,00,000 words that cover most of the words with the OXFORD dictionary.
 
+
+**Play Store** : http://bit.ly/malayalam-dictionary
+
 ### Features
 ***
 * English to Malayalam meaning.
@@ -27,4 +30,3 @@ Malayalam Dictionary is the one of the simplest, fast and user-friendly Malayala
 
 * Option for Block Ads
 
-**Play Store** : http://bit.ly/malayalam-dictionary
