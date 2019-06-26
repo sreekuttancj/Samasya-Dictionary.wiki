@@ -26,3 +26,5 @@ Malayalam Dictionary is the one of the simplest, fast and user-friendly Malayala
 * Option for Block Ads
 
 * Option for Block Ads
+
+**Play Store** : http://bit.ly/malayalam-dictionary
